@@ -1,0 +1,32 @@
+[
+  {
+    "iso_code": "INR",
+    "country": "India",
+    "common_names": ["rupee", "rupees", "indian rupee"]
+  },
+  {
+    "iso_code": "USD",
+    "country": "United States",
+    "common_names": ["dollar", "dollars", "buck", "bucks", "united states dollar", "american dollar"]
+  },
+  {
+    "iso_code": "AED",
+    "country": "United Arab Emirates",
+    "common_names": ["dirham", "dirhams", "emirati dirham"]
+  },
+  {
+    "iso_code": "GBP",
+    "country": "Great Britain",
+    "common_names": ["pound", "pounds", "quid", "sterling", "british pound"]
+  },
+  {
+    "iso_code": "EUR",
+    "country": "Eurozone",
+    "common_names": ["euro", "euros"]
+  },
+  {
+    "iso_code": "AUD",
+    "country": "Australia",
+    "common_names": ["australian dollar", "aussie dollar"]
+  }
+]
